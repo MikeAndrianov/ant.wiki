@@ -1,0 +1,1 @@
+Basic information about how to use it can be found in my blog post ["Introducing Ant: a simple background job processing library for Elixir"](https://mikeandrianov.github.io/ant-background-job-processing-library)
